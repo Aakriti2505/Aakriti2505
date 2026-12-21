@@ -43,11 +43,11 @@
 | **[Disaster-Rescue-Route-Planner](https://github.com/Aakriti2505/Disaster-Rescue-Route-Planner)** | Disaster management route-planning system using **Graph, BFS, and Dijkstra's algorithm** to compute fastest safe rescue routes around blocked roads. | `C++`, `Streamlit`, `Algorithms` |
 | **[Voyage-Exports](https://github.com/Aakriti2505/Voyage-Exports)** | Multi-page travel & tourism web application featuring destination exploration, packages, and interactive booking/contact forms. | `HTML5`, `CSS3` |
 
-### 📊 GitHub Stats
+<!-- ### 📊 GitHub Stats
 
 <div align="center">
 
 ![Aakriti's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aakriti2505&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-languages/?username=Aakriti2505&layout=compact&theme=tokyonight&hide_border=true)
 
-</div>
+</div> -->
